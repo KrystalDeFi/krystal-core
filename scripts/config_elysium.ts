@@ -13,9 +13,9 @@ export const ElysiumConfig: Record<string, IConfig> = {
     //remember to check if this compatible w/ weth that dex used
     wNative: '0xbA876237B0F021A6c6D852d6c26E107997cC5E81',
 
-    // kyberSwapV3: {
-    //   router: '',
-    // },
+    kyberSwapV3: {
+      router: '0x6131B5fae19EA4f9D964eAc0408E4408b66337b5',
+    },
 
     okx: {
       router: '0x91Ab9c4B07f479D48b60AEFE8F7E31B3760C88c1',
