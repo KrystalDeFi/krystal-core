@@ -155,6 +155,7 @@
     "swapContracts": {
       "okx": "0xd74D8891b776C2E2Db82e0E36C745C29658B9054",
       "uniswapUniversalRouter": "0x224B5024B79508F45B9b6C1941013953Ff4B392e",
+      "kyberSwapV3": "0x060a7E88d78adDCDDb917d8fAdf972eFA4A85Fc8",
       "uniSwapV4": "0x3E510B79751C75E5AF2Eb8FC4D923ef0CEFd36b0"
     },
     "lendingContracts": {}
